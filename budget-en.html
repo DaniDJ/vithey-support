@@ -129,14 +129,14 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 <p>For <b>Home</b>. (A trip's budget has its own section further down.)</p>
 <ol class="steps">
   <li>Open <b>Home</b>, then the <span class="tag">Budget</span> tab.</li>
-  <li>Tap <span class="tag">Plan a month</span> for the next month, or <span class="tag">Edit budget</span> for the current month.</li>
+  <li>In the <span class="tag">This month</span> view, pick the month with the ‹ › arrows, then tap <span class="tag">Edit the December budget</span> at the bottom (the name follows the month shown). For a month that has started, a grey “Spent: …” line under each category shows what has already gone; it turns red if you plan less.</li>
   <li>Fill in the amount of each category, first for <b>planned expenses</b>, then for <b>planned income</b>.</li>
   <li>Tap <span class="tag">Save</span>, then choose from when the change applies (see “Edit”).</li>
 </ol>
 
 <figure class="fig">
 <svg viewBox="0 0 340 520" role="img" aria-labelledby="f2t f2d">
-<title id="f2t">The Plan a month screen, zone by zone</title>
+<title id="f2t">The Edit the budget screen of a month, zone by zone</title>
 <desc id="f2d">Seven numbered zones: the month, planned expenses, a category, planned income, planned balance, alerts and the Save button.</desc>
 <rect x="10" y="8" width="300" height="504" rx="30" class="s-paper" stroke="var(--line)" stroke-width="2"/>
 <rect x="24" y="22" width="272" height="476" rx="20" class="s-page"/>
@@ -160,7 +160,7 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 <circle cx="306" cy="459" r="13" class="s-amber"/><text x="306" y="464">7</text>
 </g>
 </svg>
-<figcaption>The “Plan a month” screen: the figures are examples. The numbers are explained in the list below.</figcaption>
+<figcaption>The “Edit the budget” screen of a month: the figures are examples. The numbers are explained in the list below.</figcaption>
 </figure>
 
 <ul class="legend">
@@ -178,10 +178,9 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
   <p><b>The simplest method:</b> prepare one “typical” month by category, then let it repeat. After that, adjust only the months that are out of the ordinary.</p>
 </div>
 <ol class="steps">
-  <li>In Home &gt; Budget, <span class="tag">Year</span> view, tap <span class="tag">Plan my year</span>.</li>
-  <li>Tap the <b>Build it by category</b> card. It opens the current month, or January for another year.</li>
+  <li>In Home &gt; Budget, <span class="tag">This month</span> view, tap <span class="tag">Edit the December budget</span>. The first time, the button is called <span class="tag">Set up the December budget</span>.</li>
   <li>Fill in your categories, then <span class="tag">Save</span> and choose <span class="tag">This month and all following months</span>. Every following month takes this budget.</li>
-  <li>For a month that stands apart (August, December…), tap its name in the grid: it opens by category. Save with <span class="tag">This month only</span>.</li>
+  <li>For a month that stands apart (August, December…), switch to the <span class="tag">Year</span> view and tap that month: its editing screen opens. Save with <span class="tag">This month only</span>.</li>
 </ol>
 
 <figure class="fig">
@@ -198,7 +197,7 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 <figcaption>Orange: the normal budget. Red: a different month. Grey: a past month, which does not change.</figcaption>
 </figure>
 
-<p>Below the card, the “Or one total per month” grid also lets you enter a simple <b>total</b> for each month, without going through the categories. The <b>⌄</b> arrow to the right of a month copies its amounts to the following months.</p>
+<p>In December, the Year view shows <span class="tag">Plan 2027</span>: it takes you to the next year, where you tap a month to plan it.</p>
 
 <h2 id="modifier">Edit a budget</h2>
 <p>Open the month you want and change the amounts. When you save, Muskadia asks from when the change applies:</p>
@@ -265,14 +264,14 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 <h2 id="suivre">Follow your budget</h2>
 <p>Your budget is a reference point: Muskadia compares what you <b>planned</b> with what you <b>actually spent</b>.</p>
 <ul class="legend">
-  <li><span class="n">▸</span><span><b>Home &gt; Budget &gt; Year view.</b> Month by month: the budget, the actual and what is left. An overspent month is flagged. Tap a month to open its detail.</span></li>
-  <li><span class="n">▸</span><span><b>Month detail.</b> Total income, total expenses, the actual balance, then every line you entered. Each category reads “spent / planned”.</span></li>
+  <li><span class="n">▸</span><span><b>Home &gt; Budget &gt; Year view.</b> Month by month: the budget, the actual and what is left. An overspent month is flagged. Tap a month to edit its budget.</span></li>
+  <li><span class="n">▸</span><span><b>Home &gt; Budget &gt; This month view.</b> The current month, with its income and balance. The ‹ › arrows scroll through the months, past or future; <span class="tag">Back to December</span> brings you back to the current month. Each category reads “spent / planned”; tap it to see its expenses.</span></li>
   <li><span class="n">▸</span><span><b>Statistics.</b> How your expenses are split by category, with subcategories you can unfold.</span></li>
 </ul>
 
 <figure class="fig">
 <svg viewBox="0 0 360 250" role="img" aria-labelledby="f6t f6d">
-<title id="f6t">Reading a line of the Month detail</title>
+<title id="f6t">Reading a category in the This month view</title>
 <desc id="f6d">Groceries: 450 euros spent out of 400 planned, full bar, over by 50 euros. Leisure: 60 euros out of 100, 60 percent used.</desc>
 <rect x="8" y="8" width="344" height="110" rx="16" class="s-paper" stroke="var(--line)"/>
 <circle cx="34" cy="36" r="12" class="s-amber"/><text x="54" y="41" class="tb s-ink">Groceries</text><text x="336" y="41" text-anchor="end" class="t s-ink">€450 / €400</text>
@@ -298,7 +297,7 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 <h2 id="faq">Frequently asked questions</h2>
 
 <details><summary>How do I follow my budget?</summary><div>
-<p>For Home: <b>Budget</b> tab &gt; <b>Year</b> view to see each month, then tap a month for its <b>detail</b> (actual against planned, category by category). For a trip: the trip's <b>Budget</b> tab. <b>Statistics</b> shows how your expenses are split.</p>
+<p>For Home: <b>Budget</b> tab, <b>This month</b> view for actual against planned, category by category (the arrows change the month), and <b>Year</b> view to see every month at once. For a trip: the trip's <b>Budget</b> tab. <b>Statistics</b> shows how your expenses are split.</p>
 </div></details>
 
 <details><summary>Do I have to fill in every category?</summary><div>
@@ -318,7 +317,7 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 </div></details>
 
 <details><summary>What does “Planned, no breakdown” mean?</summary><div>
-<p>It is the part of an old budget entered before categories existed: it counts in the total but is not attached to any category. You can split it by opening the month with “Plan this month”.</p>
+<p>It is the part of an old budget entered before categories existed: it counts in the total but is not attached to any category. You can split it by opening the month with “Edit the budget”.</p>
 </div></details>
 
 <details><summary>What is the difference between “this month only” and “all following months”?</summary><div>
@@ -339,6 +338,10 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-
 
 <details><summary>Can my budget be in several currencies?</summary><div>
 <p>A budget is in a single currency: the display currency of Home or of the trip. A foreign-currency expense is converted at the rate of the day you entered it, then counted in the budget.</p>
+</div></details>
+
+<details><summary>How do I export my budget?</summary><div>
+<p>Tap <span class="tag">Export the budget</span> at the bottom of the Budget tab. For Home, the file holds the month shown (This month view) or the year shown (Year view); for a trip, the whole trip. It is a spreadsheet (CSV) to open in Numbers or Excel: planned, spent, difference and percentage for each category and subcategory, then a total. The year file adds “Planned to date”, the budget of the months already past; a trip file adds “Unallocated” if your total is more than the sum of the categories. The file has no password: choose carefully who you send it to.</p>
 </div></details>
 
 <details><summary>How do I keep my budget if I change phone?</summary><div>
