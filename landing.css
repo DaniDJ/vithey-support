@@ -126,3 +126,17 @@ body .mode-toggle{top:calc(1.1rem + 19px - 1.05rem)}
 .situ-item h3{font-size:1.25rem;line-height:1.2;margin:0 0 .4rem}
 .situ-item p{margin:0 0 1.2rem;color:var(--ink2);font-size:.97rem}
 .situ-item .phone{margin-top:auto;width:min(13rem,72%);align-self:center;border-radius:26px 26px 0 0;border-bottom:0;box-shadow:none}
+
+/* Mobile : le menu principal est masqué, sauf le lien vers la page « budget quotidien », affiché seul sous l'en-tête.
+   La ligne de l'en-tête reste inchangée : le lien est placé dessous, dans un espace réservé. */
+@media(max-width:44rem){
+  .top:has(.nav-daily){margin-bottom:2.2rem}
+  .nav:has(.nav-daily){display:flex;position:absolute;left:0;top:100%}
+  .nav:has(.nav-daily) a:not(.nav-daily){display:none}
+  .nav .nav-daily{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:.3rem 0}
+}
+
+/* Badge officiel « Download on the App Store » (fourni par Apple, à ne pas modifier) */
+.store-badge{display:inline-block;line-height:0;border-radius:9px}
+.store-badge img{display:block;height:54px;width:auto}
+.store-badge:focus-visible{outline:2px solid var(--ink);outline-offset:3px}

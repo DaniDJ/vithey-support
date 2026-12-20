@@ -44,6 +44,9 @@ h1{font:700 3.2rem/1.05 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,s
 .pill.home{background:var(--teal-bg);color:var(--teal-t)}.pill.home i{background:var(--teal)}
 .store{display:inline-block;margin-top:1.6rem;padding:.75rem 1.5rem;border-radius:14px;background:var(--amber);color:#1C2438;font-weight:700;text-decoration:none;box-shadow:var(--shadow)}
 .store:hover{filter:brightness(1.05)}
+.store-badge{display:inline-block;margin-top:1.6rem;line-height:0;border-radius:9px}
+.store-badge img{display:block;height:54px;width:auto}
+.store-badge:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .cards{display:grid;gap:1rem;margin:3rem 0 0}
 @media(min-width:34rem){.cards{grid-template-columns:1fr 1fr}}
 .card{position:relative;display:block;padding:1.3rem 1.3rem 1.2rem;border-radius:18px;background:var(--page);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;color:inherit;overflow:hidden;transition:transform .15s}
@@ -80,7 +83,7 @@ a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:
     <p class="former" data-t="former">Anciennement Vithey</p>
     <p class="lead" data-t="lead">Tes dépenses de voyage et du quotidien, sur ton téléphone. Sans compte, sans publicité.</p>
     <div class="spaces"><span class="pill trip"><i></i><span data-t="trip">Voyage</span></span><span class="pill home"><i></i><span data-t="home">Maison</span></span></div>
-    <a class="store" id="store" href="https://apps.apple.com/fr/app/muskadia/id6759218602" data-t="store">Télécharger sur l'App Store</a>
+    <a class="store-badge" id="store" href="https://apps.apple.com/fr/app/muskadia/id6759218602"><img id="storeimg" src="/img/badges/app-store-fr.svg" width="171" height="54" alt="Télécharger dans l'App Store"></a>
   </section>
 
   <section class="cards">
@@ -119,6 +122,7 @@ de:{former:"Früher Vithey",tag:"Das Reisenotizbuch für die Tasche",lead:"Deine
 };
 var HD={"fr":"/","en":"/en/","it":"/it/","es":"/es/","pt-BR":"/pt-br/","de":"/de/"},HW={"fr":"Accueil","en":"Home page","it":"Pagina iniziale","es":"Inicio","pt-BR":"Início","de":"Startseite"};
 var S={fr:"fr",en:"us",it:"it",es:"es","pt-BR":"br",de:"de"};
+var BG={fr:["fr","T\u00e9l\u00e9charger dans l\u2019App Store",171],en:["en","Download on the App Store",162],it:["it","Scarica su App Store",162],es:["es","Cons\u00edguelo en el App Store",162],"pt-BR":["pt-br","Baixar na App Store",162],de:["de","Laden im App Store",162]};
 var N=[["fr","Français"],["en","English"],["it","Italiano"],["es","Español"],["pt-BR","Português (Brasil)"],["de","Deutsch"]];
 function pick(){var l=(navigator.language||"fr").toLowerCase();if(l.indexOf("pt")===0)return"pt-BR";var p=l.slice(0,2);return L[p]?p:"fr"}
 function set(l){
@@ -127,6 +131,7 @@ function set(l){
   var hl=document.getElementById("homelink");hl.href=HD[l];hl.textContent="\u2190 "+HW[l];
   document.getElementById("budget").href=(l==="fr")?"budget.html":"budget-"+l+".html";
   document.getElementById("store").href="https://apps.apple.com/"+S[l]+"/app/muskadia/id6759218602";
+  var bi=document.getElementById("storeimg");bi.src="/img/badges/app-store-"+BG[l][0]+".svg";bi.alt=BG[l][1];bi.width=BG[l][2];
   document.getElementById("guide").href="guide.html#"+l;
   document.getElementById("priv").href="privacy.html#"+l;
   var m=document.getElementById("langmenu");m.innerHTML="";
