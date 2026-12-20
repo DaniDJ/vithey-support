@@ -36,9 +36,9 @@
 <meta name="twitter:title" content="App gratuita de control de gastos para iPhone | Muskadia">
 <meta name="twitter:description" content="Controla tus gastos e ingresos y planifica tu presupuesto mensual con Muskadia. Casa gratis, sin conexión bancaria, publicidad ni suscripción.">
 <meta name="twitter:image" content="https://muskadia.fr/img/og-es.png">
-<link rel="stylesheet" href="/landing.css?v=20261220a">
+<link rel="stylesheet" href="/landing.css?v=20261220b">
 <link rel="stylesheet" href="/theme.css?v=20261026a">
-<script src="/theme.js"></script>
+<script src="/theme.js?v=20261220b"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -166,17 +166,19 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
+  <header class="top site-head">
     <a class="brand" href="/es/"><img src="/icon.png" width="38" height="38" alt="">Muskadia</a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="/es/">Inicio</a>
-      <a href="#funciones">Funciones</a>
-      <a href="#privacidad">Tus datos</a>
-      <a href="#faq">Preguntas</a>
-      <a href="/guide.html#es">Guía</a>
-      <a href="/support.html">Soporte</a>
-    </nav>
-    <details class="lang"><summary aria-label="Cambiar de idioma">Español</summary><ul><li><a href="/budget-quotidien/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/daily-budget/" hreflang="en" lang="en">English</a></li><li><a href="/de/haushaltsbuch/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/control-de-gastos/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/it/gestione-spese/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/controle-de-gastos/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></details>
+    <div class="site-nav" id="site-nav">
+      <nav class="primary" aria-label="Navegación principal">
+        <details class="dd"><summary>Funciones</summary><ul><li><a href="/es/control-de-gastos/" aria-current="page">Presupuesto diario</a></li><li><a href="/es/#budget-voyage">Presupuesto de viaje</a></li><li><a href="/es/#voyage-a-deux">Viaje en pareja</a></li><li><a href="/es/#multidevise">Multidivisa</a></li><li><a href="/es/#carte">Mapa de gastos</a></li><li><a href="/es/#statistiques">Estadísticas</a></li></ul></details>
+        <a href="/guide.html#es">Guía</a>
+        <a href="/support.html">Soporte</a>
+      </nav>
+      <details class="lang"><summary aria-label="Cambiar de idioma"><span aria-hidden="true">&#127760;</span> Español</summary><ul><li><a href="/budget-quotidien/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/daily-budget/" hreflang="en" lang="en">English</a></li><li><a href="/de/haushaltsbuch/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/control-de-gastos/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/it/gestione-spese/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/controle-de-gastos/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></details>
+      <span class="mode-slot"></span>
+    </div>
+    <a class="dl" href="https://apps.apple.com/es/app/muskadia/id6759218602?pt=128555405&amp;ct=control-gastos-es&amp;mt=8">Descargar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menú</span></button>
   </header>
   <main>
     <nav aria-label="Ruta de navegación" style="font-size:.9rem;color:var(--ink2)"><a href="/es/">Inicio</a> › Control de gastos</nav>

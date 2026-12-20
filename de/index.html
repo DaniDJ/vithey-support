@@ -36,9 +36,9 @@
 <meta name="twitter:title" content="Muskadia: Reisekosten und Haushaltsbudget auf dem iPhone">
 <meta name="twitter:description" content="Erfasse eine Ausgabe mit zwei Handgriffen, in jeder Währung. Ohne Konto, ohne Werbung.">
 <meta name="twitter:image" content="https://muskadia.fr/img/og-de.png">
-<link rel="stylesheet" href="/landing.css?v=20261220a">
+<link rel="stylesheet" href="/landing.css?v=20261220b">
 <link rel="stylesheet" href="/theme.css?v=20261026a">
-<script src="/theme.js"></script>
+<script src="/theme.js?v=20261220b"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -189,18 +189,19 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
+  <header class="top site-head">
     <a class="brand" href="/de/"><img src="/icon.png" width="38" height="38" alt="">Muskadia</a>
-    <nav class="nav" aria-label="Hauptnavigation">
-      <a href="#carte">Karte</a>
-      <a href="#fonctions">Funktionen</a>
-      <a href="#donnees">Deine Daten</a>
-      <a href="#faq">Fragen</a>
-      <a class="nav-daily" href="/de/haushaltsbuch/">Haushaltsbuch</a>
-      <a href="/guide.html#de">Anleitung</a>
-      <a href="/support.html">Support</a>
-    </nav>
-    <details class="lang"><summary aria-label="Sprache ändern"><span aria-hidden="true">&#127760;</span> Deutsch</summary><ul><li><a href="/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch</a></li></ul></details>
+    <div class="site-nav" id="site-nav">
+      <nav class="primary" aria-label="Hauptnavigation">
+        <details class="dd"><summary>Funktionen</summary><ul><li><a href="/de/haushaltsbuch/">Haushaltsbuch</a></li><li><a href="/de/#budget-voyage">Reisebudget</a></li><li><a href="/de/#voyage-a-deux">Zu zweit reisen</a></li><li><a href="/de/#multidevise">Mehrere Währungen</a></li><li><a href="/de/#carte">Ausgabenkarte</a></li><li><a href="/de/#statistiques">Statistiken</a></li></ul></details>
+        <a href="/guide.html#de">Anleitung</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <details class="lang"><summary aria-label="Sprache ändern"><span aria-hidden="true">&#127760;</span> Deutsch</summary><ul><li><a href="/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch</a></li></ul></details>
+      <span class="mode-slot"></span>
+    </div>
+    <a class="dl" href="https://apps.apple.com/de/app/muskadia/id6759218602?pt=128555405&amp;ct=site-de&amp;mt=8">Laden</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menü</span></button>
   </header>
 
   <main>
@@ -225,9 +226,9 @@
       <p class="eyebrow">Drei Situationen</p>
       <h2>Was sich auf Reisen ändert.</h2>
       <div class="situ">
-        <figure class="situ-item"><h3>Du bist in Japan</h3><p>Tippe 4.800 ¥ ein: Der Gegenwert in Euro erscheint sofort, zum Tageskurs. Ohne Netz wird die Ausgabe erfasst und umgerechnet, sobald die Verbindung zurück ist.</p><img class="phone" loading="lazy" src="/img/de/02-saisie.webp" width="520" height="1130" alt="Eine Ausgabe von 4.800 Yen erfassen, live in Euro umgerechnet"></figure>
-        <figure class="situ-item"><h3>Ihr reist zu zweit</h3><p>Jeder zahlt mal. Muskadia merkt sich, wer was bezahlt hat, und rechnet aus, wer wem wie viel schuldet.</p><img class="phone" loading="lazy" src="/img/de/09-statistiques.webp" width="520" height="1130" alt="Die Statistik einer Reise zu zweit: Gesamt, wer wem was schuldet, Verteilung nach Kategorie"></figure>
-        <figure class="situ-item"><h3>Du hast ein Budget einzuhalten</h3><p>Lege ein Budget für die Reise und für jede Kategorie fest: Du siehst Geplantes und Ausgegebenes, und ein Hinweis meldet sich bei 80 % und 100 %.</p><img class="phone" loading="lazy" src="/img/de/06-budget-voyage.webp" width="520" height="1130" alt="Das Budget einer Reise mit einer in Unterkategorien aufgeklappten Kategorie"></figure>
+        <figure class="situ-item" id="multidevise"><h3>Du bist in Japan</h3><p>Tippe 4.800 ¥ ein: Der Gegenwert in Euro erscheint sofort, zum Tageskurs. Ohne Netz wird die Ausgabe erfasst und umgerechnet, sobald die Verbindung zurück ist.</p><img class="phone" loading="lazy" src="/img/de/02-saisie.webp" width="520" height="1130" alt="Eine Ausgabe von 4.800 Yen erfassen, live in Euro umgerechnet"></figure>
+        <figure class="situ-item" id="voyage-a-deux"><h3>Ihr reist zu zweit</h3><p>Jeder zahlt mal. Muskadia merkt sich, wer was bezahlt hat, und rechnet aus, wer wem wie viel schuldet.</p><img class="phone" loading="lazy" src="/img/de/09-statistiques.webp" width="520" height="1130" alt="Die Statistik einer Reise zu zweit: Gesamt, wer wem was schuldet, Verteilung nach Kategorie"></figure>
+        <figure class="situ-item" id="budget-voyage"><h3>Du hast ein Budget einzuhalten</h3><p>Lege ein Budget für die Reise und für jede Kategorie fest: Du siehst Geplantes und Ausgegebenes, und ein Hinweis meldet sich bei 80 % und 100 %.</p><img class="phone" loading="lazy" src="/img/de/06-budget-voyage.webp" width="520" height="1130" alt="Das Budget einer Reise mit einer in Unterkategorien aufgeklappten Kategorie"></figure>
       </div>
     </section>
 
@@ -272,7 +273,7 @@
         <div class="card"><h3>Ein Budget pro Kategorie</h3><p>Budget für die Reise und für jede Kategorie, mit Hinweis bei 80 % und 100 %. Unterteile eine Kategorie in Unterkategorien, zum Beispiel Abos: Free, Cloud, ChatGPT.</p></div>
         <div class="card h"><h3>Zuhause</h3><p>Auch der Alltag: Monatsbudget, Einnahmen, Saldo und eine Jahresübersicht, Kategorie für Kategorie aufgebaut. <a href="/de/haushaltsbuch/">Entdecke das kostenlose Haushaltsbuch</a></p></div>
         <div class="card"><h3>Karte und Orte</h3><p>Mit deiner Erlaubnis kannst du Ausgaben geolokalisieren: Die Karte zeigt, wo du Geld ausgegeben hast, und die Route deiner Reise.</p></div>
-        <div class="card"><h3>Statistik</h3><p>Gesamt, Durchschnitt pro Tag, Verteilung nach Kategorie, nach Person und nach Zahlungsart.</p></div>
+        <div class="card" id="statistiques"><h3>Statistik</h3><p>Gesamt, Durchschnitt pro Tag, Verteilung nach Kategorie, nach Person und nach Zahlungsart.</p></div>
         <div class="card"><h3>Sechs Sprachen</h3><p>Französisch, Englisch, Italienisch, Spanisch, Portugiesisch (Brasilien) und Deutsch, mit Dunkelmodus und großen Schriftgrößen.</p></div>
       </div>
       <div class="strip" role="group" aria-label="Bildschirmfotos">

@@ -36,9 +36,9 @@
 <meta name="twitter:title" content="Muskadia: gastos de viaje y presupuesto del hogar en iPhone">
 <meta name="twitter:description" content="Anota un gasto en dos gestos, en cualquier moneda. Sin cuenta, sin publicidad.">
 <meta name="twitter:image" content="https://muskadia.fr/img/og-es.png">
-<link rel="stylesheet" href="/landing.css?v=20261220a">
+<link rel="stylesheet" href="/landing.css?v=20261220b">
 <link rel="stylesheet" href="/theme.css?v=20261026a">
-<script src="/theme.js"></script>
+<script src="/theme.js?v=20261220b"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -189,18 +189,19 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
+  <header class="top site-head">
     <a class="brand" href="/es/"><img src="/icon.png" width="38" height="38" alt="">Muskadia</a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="#carte">Mapa</a>
-      <a href="#fonctions">Funciones</a>
-      <a href="#donnees">Tus datos</a>
-      <a href="#faq">Preguntas</a>
-      <a class="nav-daily" href="/es/control-de-gastos/">Control de gastos</a>
-      <a href="/guide.html#es">Guía</a>
-      <a href="/support.html">Soporte</a>
-    </nav>
-    <details class="lang"><summary aria-label="Cambiar de idioma"><span aria-hidden="true">&#127760;</span> Español</summary><ul><li><a href="/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li></ul></details>
+    <div class="site-nav" id="site-nav">
+      <nav class="primary" aria-label="Navegación principal">
+        <details class="dd"><summary>Funciones</summary><ul><li><a href="/es/control-de-gastos/">Presupuesto diario</a></li><li><a href="/es/#budget-voyage">Presupuesto de viaje</a></li><li><a href="/es/#voyage-a-deux">Viaje en pareja</a></li><li><a href="/es/#multidevise">Multidivisa</a></li><li><a href="/es/#carte">Mapa de gastos</a></li><li><a href="/es/#statistiques">Estadísticas</a></li></ul></details>
+        <a href="/guide.html#es">Guía</a>
+        <a href="/support.html">Soporte</a>
+      </nav>
+      <details class="lang"><summary aria-label="Cambiar de idioma"><span aria-hidden="true">&#127760;</span> Español</summary><ul><li><a href="/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li></ul></details>
+      <span class="mode-slot"></span>
+    </div>
+    <a class="dl" href="https://apps.apple.com/es/app/muskadia/id6759218602?pt=128555405&amp;ct=site-es&amp;mt=8">Descargar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menú</span></button>
   </header>
 
   <main>
@@ -225,9 +226,9 @@
       <p class="eyebrow">Tres situaciones</p>
       <h2>Lo que cambia en el viaje.</h2>
       <div class="situ">
-        <figure class="situ-item"><h3>Estás en Japón</h3><p>Escribe 4.800 ¥ y el equivalente en euros aparece al instante, al cambio del día. Sin red, el gasto se anota y se convierte en cuanto vuelve la conexión.</p><img class="phone" loading="lazy" src="/img/es/02-saisie.webp" width="520" height="1130" alt="Anotando un gasto de 4.800 yenes, convertido a euros en directo"></figure>
-        <figure class="situ-item"><h3>Viajas en pareja o con alguien</h3><p>Cada uno paga por turnos. Muskadia lleva la cuenta de quién ha pagado qué y calcula quién debe cuánto al otro.</p><img class="phone" loading="lazy" src="/img/es/09-statistiques.webp" width="520" height="1130" alt="Las estadísticas de un viaje a dos: total, quién debe qué, reparto por categoría"></figure>
-        <figure class="situ-item"><h3>Tienes un presupuesto que cumplir</h3><p>Fija un presupuesto para el viaje y para cada categoría: ves lo previsto y lo gastado, y salta un aviso al 80 % y al 100 %.</p><img class="phone" loading="lazy" src="/img/es/06-budget-voyage.webp" width="520" height="1130" alt="El presupuesto de un viaje con una categoría desplegada en subcategorías"></figure>
+        <figure class="situ-item" id="multidevise"><h3>Estás en Japón</h3><p>Escribe 4.800 ¥ y el equivalente en euros aparece al instante, al cambio del día. Sin red, el gasto se anota y se convierte en cuanto vuelve la conexión.</p><img class="phone" loading="lazy" src="/img/es/02-saisie.webp" width="520" height="1130" alt="Anotando un gasto de 4.800 yenes, convertido a euros en directo"></figure>
+        <figure class="situ-item" id="voyage-a-deux"><h3>Viajas en pareja o con alguien</h3><p>Cada uno paga por turnos. Muskadia lleva la cuenta de quién ha pagado qué y calcula quién debe cuánto al otro.</p><img class="phone" loading="lazy" src="/img/es/09-statistiques.webp" width="520" height="1130" alt="Las estadísticas de un viaje a dos: total, quién debe qué, reparto por categoría"></figure>
+        <figure class="situ-item" id="budget-voyage"><h3>Tienes un presupuesto que cumplir</h3><p>Fija un presupuesto para el viaje y para cada categoría: ves lo previsto y lo gastado, y salta un aviso al 80 % y al 100 %.</p><img class="phone" loading="lazy" src="/img/es/06-budget-voyage.webp" width="520" height="1130" alt="El presupuesto de un viaje con una categoría desplegada en subcategorías"></figure>
       </div>
     </section>
 
@@ -272,7 +273,7 @@
         <div class="card"><h3>Un presupuesto por categoría</h3><p>Presupuesto del viaje y de cada categoría, con un aviso al 80 % y al 100 %. Detalla una categoría en subcategorías, por ejemplo Suscripciones: Free, Cloud, ChatGPT.</p></div>
         <div class="card h"><h3>La Casa</h3><p>También el día a día: presupuesto del mes, ingresos, saldo y una vista del año construida categoría por categoría. <a href="/es/control-de-gastos/">Descubre el control de gastos gratuito</a></p></div>
         <div class="card"><h3>Mapa y lugares</h3><p>Con tu permiso, geolocaliza tus gastos: el mapa muestra dónde gastaste y el recorrido de tu viaje.</p></div>
-        <div class="card"><h3>Estadísticas</h3><p>Total, media por día, reparto por categoría, por persona y por método de pago.</p></div>
+        <div class="card" id="statistiques"><h3>Estadísticas</h3><p>Total, media por día, reparto por categoría, por persona y por método de pago.</p></div>
         <div class="card"><h3>Seis idiomas</h3><p>Francés, inglés, italiano, español, portugués (Brasil) y alemán, con modo oscuro y tamaños de texto grandes.</p></div>
       </div>
       <div class="strip" role="group" aria-label="Capturas de pantalla">

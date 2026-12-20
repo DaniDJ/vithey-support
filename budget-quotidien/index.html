@@ -36,9 +36,9 @@
 <meta name="twitter:title" content="Application de budget quotidien gratuite sur iPhone | Muskadia">
 <meta name="twitter:description" content="Gérez votre budget mensuel, vos revenus et vos dépenses sur iPhone avec Muskadia. Budget Maison gratuit, sans compte, sans publicité ni abonnement.">
 <meta name="twitter:image" content="https://muskadia.fr/img/og.png">
-<link rel="stylesheet" href="/landing.css?v=20261220a">
+<link rel="stylesheet" href="/landing.css?v=20261220b">
 <link rel="stylesheet" href="/theme.css?v=20261026a">
-<script src="/theme.js"></script>
+<script src="/theme.js?v=20261220b"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -166,17 +166,19 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
+  <header class="top site-head">
     <a class="brand" href="/"><img src="/icon.png" width="38" height="38" alt="">Muskadia</a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="/">Accueil</a>
-      <a href="#fonctions">Fonctions</a>
-      <a href="#confidentialite">Vos données</a>
-      <a href="#faq">Questions</a>
-      <a href="/guide.html#fr">Guide</a>
-      <a href="/support.html">Support</a>
-    </nav>
-    <details class="lang"><summary aria-label="Changer de langue">Français</summary><ul><li><a href="/budget-quotidien/" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="/en/daily-budget/" hreflang="en" lang="en">English</a></li><li><a href="/de/haushaltsbuch/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/control-de-gastos/" hreflang="es" lang="es">Español</a></li><li><a href="/it/gestione-spese/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/controle-de-gastos/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></details>
+    <div class="site-nav" id="site-nav">
+      <nav class="primary" aria-label="Navigation principale">
+        <details class="dd"><summary>Fonctionnalités</summary><ul><li><a href="/budget-quotidien/" aria-current="page">Budget quotidien</a></li><li><a href="/#budget-voyage">Budget voyage</a></li><li><a href="/#voyage-a-deux">Voyage en couple</a></li><li><a href="/#multidevise">Gestion multidevise</a></li><li><a href="/#carte">Carte des dépenses</a></li><li><a href="/#statistiques">Statistiques</a></li></ul></details>
+        <a href="/guide.html#fr">Guide</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <details class="lang"><summary aria-label="Changer de langue"><span aria-hidden="true">&#127760;</span> Français</summary><ul><li><a href="/budget-quotidien/" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="/en/daily-budget/" hreflang="en" lang="en">English</a></li><li><a href="/de/haushaltsbuch/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/control-de-gastos/" hreflang="es" lang="es">Español</a></li><li><a href="/it/gestione-spese/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/controle-de-gastos/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></details>
+      <span class="mode-slot"></span>
+    </div>
+    <a class="dl" href="https://apps.apple.com/fr/app/muskadia/id6759218602?pt=128555405&amp;ct=budget-quotidien-fr&amp;mt=8">Télécharger</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
   </header>
   <main>
     <nav aria-label="Fil d’Ariane" style="font-size:.9rem;color:var(--ink2)"><a href="/">Accueil</a> › Budget quotidien</nav>

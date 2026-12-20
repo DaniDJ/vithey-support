@@ -10,6 +10,7 @@
     if (mode === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', mode);
   }
   apply(read());
+  root.classList.add('js'); // l'en-tête commun replie son menu sur mobile seulement si le script tourne
 
   var L = {
     fr: { auto: 'Auto', light: 'Clair', dark: 'Sombre', label: 'Mode d’affichage' },
@@ -48,6 +49,42 @@
     });
     window.addEventListener('hashchange', paint);
     paint();
-    document.body.appendChild(b);
+    // En-tête commun : le bouton de thème prend sa place dans la barre (sinon il flotte en haut à droite)
+    var slot = document.querySelector('.mode-slot');
+    (slot || document.body).appendChild(b);
+    initHeader();
   });
+
+  // Menus de l'en-tête commun (<details>) : un seul ouvert à la fois, fermés au clic extérieur et à Échap ;
+  // bouton « Menu » sur mobile (aria-expanded).
+  function initHeader() {
+    var head = document.querySelector('.site-head');
+    if (!head) return;
+    var menus = head.querySelectorAll('details');
+    var btn = head.querySelector('.menu-btn');
+    function closeMenus(except) {
+      for (var i = 0; i < menus.length; i++) if (menus[i] !== except) menus[i].open = false;
+    }
+    function setOpen(open) {
+      head.classList.toggle('open', open);
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open) closeMenus();
+    }
+    for (var i = 0; i < menus.length; i++) {
+      menus[i].addEventListener('toggle', function (e) { if (e.target.open) closeMenus(e.target); });
+    }
+    if (btn) btn.addEventListener('click', function () { setOpen(!head.classList.contains('open')); });
+    document.addEventListener('click', function (e) {
+      if (!head.contains(e.target)) { closeMenus(); setOpen(false); }
+      else if (!e.target.closest('details')) closeMenus();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var open = head.querySelector('details[open]');
+      if (open) { open.open = false; open.querySelector('summary').focus(); }
+      else if (head.classList.contains('open')) { setOpen(false); btn.focus(); }
+    });
+    // un lien d'ancre de la même page referme le menu mobile
+    head.addEventListener('click', function (e) { if (e.target.closest('a[href*="#"]')) setOpen(false); });
+  }
 })();
