@@ -28,6 +28,8 @@
     var n = (navigator.language || 'en');
     return L[n] ? n : (L[n.slice(0, 2)] ? n.slice(0, 2) : 'en');
   }
+  var HOME = { fr: '/', en: '/en/', it: '/it/', es: '/es/', 'pt-BR': '/pt-br/', de: '/de/' };
+  var HOMEWORD = { fr: 'Accueil', en: 'Home page', it: 'Pagina iniziale', es: 'Inicio', 'pt-BR': 'Início', de: 'Startseite' };
   var ICON = { auto: '◐', light: '☀', dark: '☾' };
   var ORDER = ['auto', 'light', 'dark'];
 
@@ -61,6 +63,24 @@
       slot.appendChild(langFixed);
     }
     (slot || document.body).appendChild(b);
+    // en-tête commun, mobile et tablette : le bouton de thème descend dans le pied de page
+    var foot = slot && slot.classList.contains('mode-slot') && document.querySelector('footer');
+    if (foot) {
+      var footSlot = document.createElement('div');
+      footSlot.className = 'mode-foot';
+      foot.appendChild(footSlot);
+      var mq = window.matchMedia('(max-width: 62rem)');
+      var place = function () { (mq.matches ? footSlot : slot).appendChild(b); };
+      if (mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);
+      place();
+    }
+    // pages hors accueil : le bouton logo ramène à l'accueil de la langue affichée (guide, support… changent de langue par #code)
+    var home = document.querySelector('.home-btn');
+    if (home) {
+      var setHome = function () { home.href = HOME[lang()] || '/'; home.title = HOMEWORD[lang()] || 'Muskadia'; };
+      window.addEventListener('hashchange', setHome);
+      setHome();
+    }
     initHeader();
     initToTop();
   });

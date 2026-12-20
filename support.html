@@ -69,13 +69,13 @@ a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:
 .homeback a{color:var(--ink2);text-decoration:none}
 .homeback a:hover{color:var(--ink);text-decoration:underline}
 </style>
-<link rel="stylesheet" href="theme.css?v=20261220g">
-<script src="theme.js?v=20261220g"></script>
+<link rel="stylesheet" href="theme.css?v=20261220i">
+<script src="theme.js?v=20261220i"></script>
 </head>
 <body>
+<a class="home-btn" href="/"><img src="/icon.png" alt="" width="26" height="26"><span>Muskadia</span></a>
 <details class="lang-fixed"><summary aria-label="Langue / Language"><span aria-hidden="true">&#127760;</span> <span id="langcur">Français</span></summary><ul id="langmenu"></ul></details>
 <main>
-  <p class="homeback"><a id="homelink" href="/">&larr; Accueil</a></p>
   <section class="hero">
     <img class="icon" src="icon.png" alt="" width="112" height="112">
     <h1>Muskadia</h1>
@@ -128,10 +128,10 @@ function pick(){var l=(navigator.language||"fr").toLowerCase();if(l.indexOf("pt"
 function set(l){
   var d=L[l];document.documentElement.lang=l;
   document.querySelectorAll("[data-t]").forEach(function(e){var v=d[e.getAttribute("data-t")];if(v!==undefined)e.textContent=v});
-  var hl=document.getElementById("homelink");hl.href=HD[l];hl.textContent="\u2190 "+HW[l];
   document.getElementById("budget").href=(l==="fr")?"budget.html":"budget-"+l+".html";
   document.getElementById("store").href="https://apps.apple.com/"+S[l]+"/app/muskadia/id6759218602";
   var bi=document.getElementById("storeimg");bi.src="/img/badges/app-store-"+BG[l][0]+".svg";bi.alt=BG[l][1];bi.width=BG[l][2];
+  var hb=document.querySelector(".home-btn");if(hb){hb.href=HD[l];hb.title=HW[l];}
   document.getElementById("guide").href="guide.html#"+l;
   document.getElementById("priv").href="privacy.html#"+l;
   var m=document.getElementById("langmenu");m.innerHTML="";
