@@ -80,7 +80,7 @@ a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:
     <p class="former" data-t="former">Anciennement Vithey</p>
     <p class="lead" data-t="lead">Tes dépenses de voyage et du quotidien, sur ton téléphone. Sans compte, sans publicité.</p>
     <div class="spaces"><span class="pill trip"><i></i><span data-t="trip">Voyage</span></span><span class="pill home"><i></i><span data-t="home">Maison</span></span></div>
-    <a class="store" id="store" href="https://apps.apple.com/fr/app/id6759218602" data-t="store">Télécharger sur l'App Store</a>
+    <a class="store" id="store" href="https://apps.apple.com/fr/app/muskadia/id6759218602" data-t="store">Télécharger sur l'App Store</a>
   </section>
 
   <section class="cards">
@@ -126,7 +126,7 @@ function set(l){
   document.querySelectorAll("[data-t]").forEach(function(e){var v=d[e.getAttribute("data-t")];if(v!==undefined)e.textContent=v});
   var hl=document.getElementById("homelink");hl.href=HD[l];hl.textContent="\u2190 "+HW[l];
   document.getElementById("budget").href=(l==="fr")?"budget.html":"budget-"+l+".html";
-  document.getElementById("store").href="https://apps.apple.com/"+S[l]+"/app/id6759218602";
+  document.getElementById("store").href="https://apps.apple.com/"+S[l]+"/app/muskadia/id6759218602";
   document.getElementById("guide").href="guide.html#"+l;
   document.getElementById("priv").href="privacy.html#"+l;
   var m=document.getElementById("langmenu");m.innerHTML="";
