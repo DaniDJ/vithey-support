@@ -51,9 +51,41 @@
     paint();
     // En-tête commun : le bouton de thème prend sa place dans la barre (sinon il flotte en haut à droite)
     var slot = document.querySelector('.mode-slot');
+    var langFixed = document.querySelector('.lang-fixed');
+    if (!slot && langFixed) {
+      // pages hors accueil : sélecteur de langue et bouton de thème côte à côte (plus de chevauchement
+      // quand le libellé du thème s'allonge : « Sombre », « Dunkel »…)
+      slot = document.createElement('div');
+      slot.className = 'top-tools';
+      langFixed.parentNode.insertBefore(slot, langFixed);
+      slot.appendChild(langFixed);
+    }
     (slot || document.body).appendChild(b);
     initHeader();
+    initToTop();
   });
+
+  // Bouton « haut de page » (accueils et pages SEO) : apparaît après un écran de défilement
+  var TOP = { fr: 'Haut de page', en: 'Back to top', it: 'Torna su', es: 'Volver arriba', 'pt-BR': 'Voltar ao topo', de: 'Nach oben' };
+  function initToTop() {
+    if (!document.querySelector('.site-head')) return;
+    var t = document.createElement('button');
+    t.type = 'button';
+    t.className = 'to-top';
+    t.innerHTML = '<span aria-hidden="true">\u2191</span>';
+    t.setAttribute('aria-label', TOP[lang()] || TOP.en);
+    t.title = t.getAttribute('aria-label');
+    t.addEventListener('click', function () {
+      var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+      var brand = document.querySelector('.site-head .brand');
+      if (brand) brand.focus({ preventScroll: true });
+    });
+    function update() { t.classList.toggle('show', window.scrollY > window.innerHeight); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+    document.body.appendChild(t);
+  }
 
   // Menus de l'en-tête commun (<details>) : un seul ouvert à la fois, fermés au clic extérieur et à Échap ;
   // bouton « Menu » sur mobile (aria-expanded).

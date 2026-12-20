@@ -70,3 +70,8 @@ svg text{font-family:var(--sans)}
 /* Même hauteur pour le bouton de mode et le sélecteur de langue (alignés sur la ligne de tête) */
 .mode-toggle{height:2.1rem;box-sizing:border-box;display:inline-flex;align-items:center}
 .lang-fixed summary{height:2.1rem;box-sizing:border-box}
+
+/* Pages hors accueil : theme.js regroupe le sélecteur de langue et le bouton de thème dans une même barre fixe */
+.top-tools{position:fixed;top:.6rem;right:.6rem;z-index:20;display:flex;align-items:center;gap:.4rem}
+.top-tools .lang-fixed,.top-tools .mode-toggle{position:relative;top:auto;right:auto}
+@media print{.top-tools{display:none}}
