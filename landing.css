@@ -194,3 +194,43 @@ body .mode-toggle{top:calc(1.1rem + 19px - 1.05rem)}
 .to-top:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.to-top{transition:none}}
 @media print{.to-top{display:none}}
+
+/* Rubrique Conseils : articles (colonne de lecture, tableaux lisibles sur mobile) */
+.crumbs{font-size:.9rem;color:var(--ink2);padding-top:.4rem}
+.crumbs a{color:var(--ink2)}
+.prose{max-width:44rem;padding:1.6rem 0 0}
+.prose h1{font-size:clamp(2rem,5vw,3rem);line-height:1.08;margin-bottom:1.4rem}
+.prose h2{font-size:clamp(1.45rem,3.2vw,1.9rem);line-height:1.15;letter-spacing:-.01em;margin:2.6rem 0 .8rem}
+.prose h3{font-size:1.2rem;line-height:1.3;margin:1.6rem 0 .4rem}
+.prose p,.prose ul{margin:0 0 1rem}
+.prose ul{padding-left:1.2rem}
+.prose li{margin:.3rem 0}
+.prose li::marker{color:var(--amber-t)}
+.prose .last{margin-top:3rem;text-align:left}
+.prose .last h2{margin-top:0}
+.prose .last .cta{margin-top:1.2rem}
+.table-wrap{margin:1.2rem 0 1.4rem;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:var(--page);box-shadow:var(--shadow)}
+.table-wrap:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.table-wrap table{width:100%;border-collapse:collapse;font-size:.95rem;font-variant-numeric:tabular-nums}
+.table-wrap th,.table-wrap td{padding:.6rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.table-wrap thead th{font-weight:700;background:var(--amber-bg);color:var(--ink)}
+.table-wrap tbody tr:last-child>*{border-bottom:0}
+.table-wrap tbody th{font-weight:600}
+.table-wrap .num{text-align:right}.table-wrap td.num{white-space:nowrap}
+@media(max-width:30rem){.table-wrap table{font-size:.88rem}.table-wrap th,.table-wrap td{padding:.5rem .6rem}}
+.tips-head{padding:1.6rem 0 0}
+.tips-head .lead{max-width:38rem}
+.cards.tips{grid-template-columns:1fr}
+@media(min-width:44rem){.cards.tips{grid-template-columns:1fr 1fr}}
+.card.tip h2{font-size:1.35rem;line-height:1.25;margin:0 0 .5rem;max-width:none}
+.card.tip h2 a{color:var(--ink);text-decoration:none}
+.card.tip h2 a:hover,.card.tip h2 a:focus-visible{text-decoration:underline;text-underline-offset:.15em}
+.card.tip .more{margin:.9rem 0 0;font-weight:600}
+/* Illustrations des articles (ratio 3:2, légende sous l'image) */
+.illus{margin:1.6rem 0 1.8rem}
+.illus img,.thumb img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:var(--page)}
+.illus img{box-shadow:var(--shadow)}
+.illus figcaption,.thumb figcaption{margin-top:.5rem;font-size:.85rem;font-style:italic;color:var(--ink2)}
+.hero-illus{margin-top:0}
+.thumb{margin:0 0 1rem}
+.thumb img{border-radius:12px}
